@@ -47,3 +47,5 @@ git config core.hooksPath .githooks
 - Used **::add-mask::** for dynamically retrieved secrets
 - Terraform manages AWS Secrets Manager for auditability
 - Pre-commit hook uses regex patterns matching gitleaks rules
+
+# Submit
